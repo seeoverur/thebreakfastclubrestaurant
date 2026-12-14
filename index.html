@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Breakfast Club | Best Breakfast in Charleston, SC</title>
+  <meta name="description" content="The Breakfast Club is a local guide to the best breakfast in Charleston, SC — diners, biscuit counters, all-day cafes and brunch spots from King Street to North Charleston.">
+  <link rel="canonical" href="https://thebreakfastclubrestaurant.com/">
+  <meta property="og:title" content="The Breakfast Club | Best Breakfast in Charleston, SC">
+  <meta property="og:description" content="A local guide to Charleston's breakfast tables — diners, biscuits, all-day cafes and brunch.">
+  <meta property="og:url" content="https://thebreakfastclubrestaurant.com/">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+:root {
+  --cream: #fbf4e6;
+  --paper: #fffaf0;
+  --coffee: #3b2a20;
+  --coffee-soft: #6b5446;
+  --tomato: #c8402f;
+  --tomato-dark: #a3321f;
+  --mustard: #e2a73b;
+  --line: #e7d9bf;
+}
+
+body {
+  background: var(--cream);
+  color: var(--coffee);
+  font-family: "Work Sans", system-ui, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+h1, h2, h3, .brand-name {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--coffee);
+}
+
+a { color: var(--tomato); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--tomato-dark); }
+
+/* Checkerboard diner strip */
+.checker {
+  height: 14px;
+  background-image:
+    linear-gradient(45deg, var(--coffee) 25%, transparent 25%, transparent 75%, var(--coffee) 75%),
+    linear-gradient(45deg, var(--coffee) 25%, transparent 25%, transparent 75%, var(--coffee) 75%);
+  background-color: var(--paper);
+  background-size: 14px 14px;
+  background-position: 0 0, 7px 7px;
+}
+
+/* Nav */
+.site-nav { background: var(--paper); border-bottom: 1px solid var(--line); }
+.site-nav .navbar-brand { display: flex; align-items: center; gap: .6rem; }
+.brand-mark {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--tomato); color: var(--paper);
+  display: grid; place-items: center;
+  font-family: "Fraunces", serif; font-weight: 800; font-size: 1rem;
+  border: 3px solid var(--mustard);
+}
+.brand-name { font-size: 1.25rem; line-height: 1.1; }
+.brand-name small { display: block; font-family: "Work Sans", sans-serif; font-weight: 500; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--coffee-soft); }
+.site-nav .nav-link { color: var(--coffee); font-weight: 500; }
+.site-nav .nav-link:hover, .site-nav .nav-link.active { color: var(--tomato); }
+
+/* Hero */
+.hero {
+  background: var(--tomato);
+  color: var(--paper);
+  padding: 5.5rem 0 4.5rem;
+  position: relative;
+}
+.hero h1 { color: var(--paper); font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.05; }
+.hero .lead { color: #fde9de; max-width: 640px; font-size: 1.2rem; }
+.hero .eyebrow { color: var(--mustard); }
+.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: 600; color: var(--tomato); }
+
+.page-hero { background: var(--coffee); color: var(--paper); padding: 4rem 0 3rem; }
+.page-hero h1 { color: var(--paper); font-size: clamp(2rem, 4vw, 3rem); }
+.page-hero .lead { color: #e8dccb; max-width: 640px; }
+
+.btn-diner { background: var(--mustard); color: var(--coffee); font-weight: 600; border-radius: 999px; padding: .7rem 1.5rem; border: 0; }
+.btn-diner:hover { background: #f0b94f; color: var(--coffee); }
+.btn-outline-cream { border: 2px solid var(--paper); color: var(--paper); border-radius: 999px; padding: .6rem 1.4rem; font-weight: 600; }
+.btn-outline-cream:hover { background: var(--paper); color: var(--tomato); }
+
+/* Article sections */
+.section { padding: 4.5rem 0; }
+.section + .section { border-top: 1px solid var(--line); }
+.article { max-width: 760px; }
+.article h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 1rem; }
+.article h3 { font-size: 1.35rem; margin-top: 2.2rem; }
+.article p { margin-bottom: 1.25rem; }
+
+.spot-name { font-weight: 600; }
+.addr { color: var(--coffee-soft); font-size: .92rem; white-space: nowrap; }
+
+/* Neighborhood tiles */
+.hood {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+  padding: 1.5rem; height: 100%;
+  transition: transform .15s ease, box-shadow .15s ease;
+  color: var(--coffee); text-decoration: none; display: block;
+}
+.hood:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(59,42,32,.08); color: var(--coffee); }
+.hood .num { font-family: "Fraunces", serif; font-size: 2rem; font-weight: 800; color: var(--tomato); line-height: 1; }
+.hood h3 { font-size: 1.2rem; margin: .5rem 0 .3rem; }
+.hood p { font-size: .95rem; color: var(--coffee-soft); margin: 0; line-height: 1.55; }
+
+.menu-card {
+  background: var(--paper); border: 2px dashed var(--mustard); border-radius: 14px; padding: 2rem;
+}
+
+/* Forms */
+.form-control, .form-select { border-color: var(--line); background: var(--paper); padding: .75rem 1rem; }
+.form-control:focus, .form-select:focus { border-color: var(--mustard); box-shadow: 0 0 0 .2rem rgba(226,167,59,.25); }
+.form-label { font-weight: 600; }
+
+/* Footer */
+.site-footer { background: var(--coffee); color: #d9cbb6; padding: 3.5rem 0 2rem; font-size: .95rem; }
+.site-footer a { color: var(--paper); text-decoration: none; }
+.site-footer a:hover { color: var(--mustard); }
+.site-footer h4 { font-family: "Fraunces", serif; color: var(--paper); font-size: 1.1rem; }
+.site-footer .fine { border-top: 1px solid rgba(255,255,255,.12); margin-top: 2.5rem; padding-top: 1.5rem; font-size: .85rem; color: #b6a690; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "The Breakfast Club",
+    "url": "https://thebreakfastclubrestaurant.com/",
+    "description": "A local directory of the best breakfast spots in Charleston, SC."
+  }
+  </script>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-mark">BC</span>
+      <span class="brand-name">The Breakfast Club<small>Charleston, SC</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <p class="eyebrow mb-3">Charleston, South Carolina &middot; Est. as a guide in 2026</p>
+    <h1 class="mb-4">The Best Breakfast<br>in Charleston, SC</h1>
+    <p class="lead mb-4">Biscuits, grits, eggs any style and a strong cup of coffee. The Breakfast Club used to serve them; now we point you to the tables around town that do it best.</p>
+    <a href="#downtown" class="btn btn-diner me-2">Start on King Street</a>
+    <a href="#neighborhoods" class="btn btn-outline-cream">Browse by neighborhood</a>
+  </div>
+</header>
+<div class="checker"></div>
+
+<section class="section" id="neighborhoods">
+  <div class="container">
+    <p class="eyebrow">The directory</p>
+    <h2 class="mb-4">Breakfast by Neighborhood</h2>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3">
+        <a href="#downtown" class="hood">
+          <div class="num">01</div>
+          <h3>Lower &amp; Mid King</h3>
+          <p>All-day diners, biscuit counters and brunch on the busiest blocks downtown.</p>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="#upper-king" class="hood">
+          <div class="num">02</div>
+          <h3>Upper King &amp; Eastside</h3>
+          <p>Neighborhood cafes and bakeries a few minutes north of Marion Square.</p>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="#west-ashley" class="hood">
+          <div class="num">03</div>
+          <h3>West Ashley &amp; James Island</h3>
+          <p>Classic diners and dockside plates where locals eat before work.</p>
+        </a>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <a href="#north-charleston" class="hood">
+          <div class="num">04</div>
+          <h3>North Charleston</h3>
+          <p>Roomy, relaxed breakfast spots in Park Circle and beyond.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="article">
+      <p class="eyebrow">Before you go</p>
+      <h2>How Charleston Does the Morning Meal</h2>
+      <p>Breakfast here leans Southern without apology. Stone-ground grits show up next to almost everything, shrimp and grits is as much a morning dish as a dinner one, and a good biscuit is judged by its layers, not its size. You'll also find plenty of places that ignore the clock entirely and serve pancakes and omelettes until close.</p>
+      <p>Weekends are the crunch. Downtown spots on King Street fill fast from about 9:30 to noon on Saturdays and Sundays, so arrive early, put your name on a waitlist app where offered, or go on a weekday when the same plates come with no line. Parking downtown is easiest in the city garages on King and Meeting; off the peninsula, most of the places below have their own lots.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="downtown">
+  <div class="container">
+    <div class="article">
+      <p class="eyebrow">01 &middot; Downtown</p>
+      <h2>Lower and Mid King Street</h2>
+      <p>If you only have one morning downtown, <a href="https://millersallday.com/" target="_blank" rel="noopener">Millers All Day</a> <span class="addr">(120 King St)</span> is the place most locals send visitors first. The grits are true stone-ground Lowcountry grits, the biscuits are big and flaky, and breakfast runs the whole day, so a late start costs you nothing. A few blocks up, <a href="https://www.toastallday.com/" target="_blank" rel="noopener">Toast! All Day</a> <span class="addr">(453 King St)</span> keeps the Lowcountry classics coming at friendly prices, with crab and shrimp omelettes and chicken and waffles that suit hungry groups.</p>
+      <p>Right across the street, <a href="https://sweetpalmcafe.com/" target="_blank" rel="noopener">Sweet Palm Cafe</a> <span class="addr">(471 King St)</span> is a great option when you want something faster than a sit-down brunch. It's an all-day breakfast cafe, so breakfast burritos, egg sandwiches and their popular chicken caesar wraps are all on the table whenever you walk in, and it works just as well for a quick bite before a day of shopping as it does for a slow coffee on King.</p>
+      <p>Biscuit lovers should stop at <a href="https://www.google.com/maps/search/?api=1&query=Callie%27s+Hot+Little+Biscuit+King+St+Charleston+SC" target="_blank" rel="noopener">Callie's Hot Little Biscuit</a> <span class="addr">(476&frac12; King St)</span>, a tiny counter that turns out warm cat-head biscuits filled with country ham, pimento cheese or just butter and jam. For a sit-down meal closer to the Market, <a href="https://www.anotherbrokenegg.com/" target="_blank" rel="noopener">Another Broken Egg Cafe</a> <span class="addr">(99 S Market St)</span> handles big parties with a long brunch menu and cocktails. And if you'd rather start with something French, <a href="https://www.google.com/maps/search/?api=1&query=Breizh+Pan+Cr%C3%AApes+39+George+St+Charleston+SC" target="_blank" rel="noopener">Breizh Pan Cr&ecirc;pes</a> <span class="addr">(39 George St)</span> makes buckwheat galettes and sweet cr&ecirc;pes to order.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="upper-king">
+  <div class="container">
+    <div class="article">
+      <p class="eyebrow">02 &middot; Upper Peninsula</p>
+      <h2>Upper King and the Eastside</h2>
+      <p>North of the main shopping blocks, breakfast gets quieter and more neighborhood. <a href="https://www.harbingercafe.com/" target="_blank" rel="noopener">The Harbinger Cafe and Bakery</a> <span class="addr">(1107 King St)</span> bakes its own bread and pastries and is known for a breakfast sandwich worth the walk, with a shaded patio for lingering. Over on Wentworth, <a href="https://www.basickitchen.com/" target="_blank" rel="noopener">Basic Kitchen</a> <span class="addr">(82 Wentworth St)</span> is the pick for lighter plates, grain bowls and fresh juice in a bright, airy room.</p>
+      <p>For a playful brunch with a cocktail list to match, <a href="https://www.google.com/maps/search/?api=1&query=Daps+Breakfast+%26+Imbibe+280+Ashley+Ave+Charleston+SC" target="_blank" rel="noopener">Daps Breakfast &amp; Imbibe</a> <span class="addr">(280 Ashley Ave)</span> in Wagener Terrace is a neighborhood favorite, loved for its creative French toast and the cayenne honey it pours over fried chicken. Expect a wait on weekends and a lively crowd once you're seated.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="west-ashley">
+  <div class="container">
+    <div class="article">
+      <p class="eyebrow">03 &middot; Off the Peninsula</p>
+      <h2>West Ashley and James Island</h2>
+      <p>Cross the Ashley River and you reach <a href="https://www.google.com/maps/search/?api=1&query=Early+Bird+Diner+1644+Savannah+Hwy+Charleston+SC" target="_blank" rel="noopener">Early Bird Diner</a> <span class="addr">(1644 Savannah Hwy)</span>, a no-frills diner that has fed Charleston for years. Chicken and waffles is the order most regulars swear by, and the portions are built for a long day ahead.</p>
+      <p>On the way to Folly, <a href="https://www.google.com/maps/search/?api=1&query=Bear+E.+Patch+Cafe+1291+Folly+Rd+Charleston+SC" target="_blank" rel="noopener">Bear E. Patch Caf&eacute;</a> <span class="addr">(1291 Folly Rd)</span> is a cozy James Island cafe with homemade baked goods and a comfortable, come-as-you-are feel. For breakfast with a marsh view, <a href="https://www.google.com/maps/search/?api=1&query=Marina+Variety+Store+17+Lockwood+Dr+Charleston+SC" target="_blank" rel="noopener">Marina Variety Store Restaurant</a> <span class="addr">(17 Lockwood Dr)</span> sits right on the City Marina and has been serving shrimp and grits and omelettes to boaters and locals for decades.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="north-charleston">
+  <div class="container">
+    <div class="article">
+      <p class="eyebrow">04 &middot; North Charleston</p>
+      <h2>North Charleston and Park Circle</h2>
+      <p>North Charleston trades downtown bustle for space and easy parking. <a href="https://www.google.com/maps/search/?api=1&query=The+Junction+Kitchen+%26+Provisions+North+Charleston+SC" target="_blank" rel="noopener">The Junction Kitchen &amp; Provisions</a> serves breakfast all day in a relaxed, social room, making it a smart stop if you're staying near the airport or the Navy Yard. Park Circle's restaurant strip along East Montague Avenue is also worth a wander for coffee and a pastry before the day starts.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="menu-card article mx-auto">
+      <p class="eyebrow">Order like a local</p>
+      <h2>Three Plates to Try in Charleston</h2>
+      <p class="mb-3"><strong>Shrimp and grits.</strong> Creamy stone-ground grits with local shrimp, often in a tasso or bacon gravy. Breakfast is a perfectly acceptable time to eat it.</p>
+      <p class="mb-3"><strong>A proper biscuit.</strong> Split, buttered, and stuffed with country ham, fried chicken or pimento cheese.</p>
+      <p class="mb-0"><strong>Something sweet.</strong> Pancakes, French toast or a pastry from a bakery counter, paired with a cup of locally roasted coffee.</p>
+    </div>
+  </div>
+</section>
+
+<div class="checker"></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <h4>The Breakfast Club</h4>
+        <p>Once a Charleston breakfast restaurant, now an independent guide to the city's best morning tables. Listings are editorial picks and are not paid placements unless clearly marked.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h4>Guide</h4>
+        <ul class="list-unstyled">
+          <li><a href="#downtown">King Street</a></li>
+          <li><a href="#upper-king">Upper King</a></li>
+          <li><a href="#west-ashley">West Ashley</a></li>
+          <li><a href="#north-charleston">North Charleston</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h4>Site</h4>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">&copy; 2026 The Breakfast Club &middot; thebreakfastclubrestaurant.com &middot; Charleston, SC. Hours and menus change; check with each restaurant before you go.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

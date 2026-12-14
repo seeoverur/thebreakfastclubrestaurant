@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | The Breakfast Club Charleston</title>
+  <meta name="description" content="Contact The Breakfast Club to suggest a Charleston breakfast spot or update a listing.">
+  <link rel="canonical" href="https://thebreakfastclubrestaurant.com/contact.html">
+  <meta property="og:title" content="Contact | The Breakfast Club Charleston">
+  <meta property="og:description" content="Contact The Breakfast Club to suggest a Charleston breakfast spot or update a listing.">
+  <meta property="og:url" content="https://thebreakfastclubrestaurant.com/contact.html">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+:root {
+  --cream: #fbf4e6;
+  --paper: #fffaf0;
+  --coffee: #3b2a20;
+  --coffee-soft: #6b5446;
+  --tomato: #c8402f;
+  --tomato-dark: #a3321f;
+  --mustard: #e2a73b;
+  --line: #e7d9bf;
+}
+
+body {
+  background: var(--cream);
+  color: var(--coffee);
+  font-family: "Work Sans", system-ui, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+h1, h2, h3, .brand-name {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--coffee);
+}
+
+a { color: var(--tomato); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--tomato-dark); }
+
+/* Checkerboard diner strip */
+.checker {
+  height: 14px;
+  background-image:
+    linear-gradient(45deg, var(--coffee) 25%, transparent 25%, transparent 75%, var(--coffee) 75%),
+    linear-gradient(45deg, var(--coffee) 25%, transparent 25%, transparent 75%, var(--coffee) 75%);
+  background-color: var(--paper);
+  background-size: 14px 14px;
+  background-position: 0 0, 7px 7px;
+}
+
+/* Nav */
+.site-nav { background: var(--paper); border-bottom: 1px solid var(--line); }
+.site-nav .navbar-brand { display: flex; align-items: center; gap: .6rem; }
+.brand-mark {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--tomato); color: var(--paper);
+  display: grid; place-items: center;
+  font-family: "Fraunces", serif; font-weight: 800; font-size: 1rem;
+  border: 3px solid var(--mustard);
+}
+.brand-name { font-size: 1.25rem; line-height: 1.1; }
+.brand-name small { display: block; font-family: "Work Sans", sans-serif; font-weight: 500; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--coffee-soft); }
+.site-nav .nav-link { color: var(--coffee); font-weight: 500; }
+.site-nav .nav-link:hover, .site-nav .nav-link.active { color: var(--tomato); }
+
+/* Hero */
+.hero {
+  background: var(--tomato);
+  color: var(--paper);
+  padding: 5.5rem 0 4.5rem;
+  position: relative;
+}
+.hero h1 { color: var(--paper); font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.05; }
+.hero .lead { color: #fde9de; max-width: 640px; font-size: 1.2rem; }
+.hero .eyebrow { color: var(--mustard); }
+.eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; font-weight: 600; color: var(--tomato); }
+
+.page-hero { background: var(--coffee); color: var(--paper); padding: 4rem 0 3rem; }
+.page-hero h1 { color: var(--paper); font-size: clamp(2rem, 4vw, 3rem); }
+.page-hero .lead { color: #e8dccb; max-width: 640px; }
+
+.btn-diner { background: var(--mustard); color: var(--coffee); font-weight: 600; border-radius: 999px; padding: .7rem 1.5rem; border: 0; }
+.btn-diner:hover { background: #f0b94f; color: var(--coffee); }
+.btn-outline-cream { border: 2px solid var(--paper); color: var(--paper); border-radius: 999px; padding: .6rem 1.4rem; font-weight: 600; }
+.btn-outline-cream:hover { background: var(--paper); color: var(--tomato); }
+
+/* Article sections */
+.section { padding: 4.5rem 0; }
+.section + .section { border-top: 1px solid var(--line); }
+.article { max-width: 760px; }
+.article h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 1rem; }
+.article h3 { font-size: 1.35rem; margin-top: 2.2rem; }
+.article p { margin-bottom: 1.25rem; }
+
+.spot-name { font-weight: 600; }
+.addr { color: var(--coffee-soft); font-size: .92rem; white-space: nowrap; }
+
+/* Neighborhood tiles */
+.hood {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+  padding: 1.5rem; height: 100%;
+  transition: transform .15s ease, box-shadow .15s ease;
+  color: var(--coffee); text-decoration: none; display: block;
+}
+.hood:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(59,42,32,.08); color: var(--coffee); }
+.hood .num { font-family: "Fraunces", serif; font-size: 2rem; font-weight: 800; color: var(--tomato); line-height: 1; }
+.hood h3 { font-size: 1.2rem; margin: .5rem 0 .3rem; }
+.hood p { font-size: .95rem; color: var(--coffee-soft); margin: 0; line-height: 1.55; }
+
+.menu-card {
+  background: var(--paper); border: 2px dashed var(--mustard); border-radius: 14px; padding: 2rem;
+}
+
+/* Forms */
+.form-control, .form-select { border-color: var(--line); background: var(--paper); padding: .75rem 1rem; }
+.form-control:focus, .form-select:focus { border-color: var(--mustard); box-shadow: 0 0 0 .2rem rgba(226,167,59,.25); }
+.form-label { font-weight: 600; }
+
+/* Footer */
+.site-footer { background: var(--coffee); color: #d9cbb6; padding: 3.5rem 0 2rem; font-size: .95rem; }
+.site-footer a { color: var(--paper); text-decoration: none; }
+.site-footer a:hover { color: var(--mustard); }
+.site-footer h4 { font-family: "Fraunces", serif; color: var(--paper); font-size: 1.1rem; }
+.site-footer .fine { border-top: 1px solid rgba(255,255,255,.12); margin-top: 2.5rem; padding-top: 1.5rem; font-size: .85rem; color: #b6a690; }
+  </style>
+  </head>
+<body>
+
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <span class="brand-mark">BC</span>
+      <span class="brand-name">The Breakfast Club<small>Charleston, SC</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <p class="eyebrow mb-2" style="color:var(--mustard)">Contact</p>
+    <h1 class="mb-3">Contact The Breakfast Club</h1>
+    <p class="lead mb-0">Suggestions, corrections and restaurant updates are always welcome.</p>
+  </div>
+</header>
+<div class="checker"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="article">
+          <h2>Get in Touch</h2>
+          <p>Know a breakfast spot we should try, need a listing corrected, or have a question about the guide? Send a message and we'll get back to you.</p>
+          <p>Restaurant owners are welcome to share updates on hours, menus or new locations. The Breakfast Club no longer operates as a restaurant, so we can't take reservations or food orders.</p>
+          <p class="mb-1"><strong>Email</strong></p>
+          <p><a href="mailto:hello@thebreakfastclubrestaurant.com">hello@thebreakfastclubrestaurant.com</a></p>
+          <p class="mb-1"><strong>Based in</strong></p>
+          <p>Charleston, South Carolina</p>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="menu-card">
+          <form action="mailto:hello@thebreakfastclubrestaurant.com" method="post" enctype="text/plain">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+              </div>
+              <div class="col-12">
+                <label for="topic" class="form-label">Topic</label>
+                <select class="form-select" id="topic" name="topic">
+                  <option>Suggest a breakfast spot</option>
+                  <option>Update or correct a listing</option>
+                  <option>Restaurant owner inquiry</option>
+                  <option>General question</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="6" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-diner">Send Message</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="checker"></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <h4>The Breakfast Club</h4>
+        <p>Once a Charleston breakfast restaurant, now an independent guide to the city's best morning tables. Listings are editorial picks and are not paid placements unless clearly marked.</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h4>Guide</h4>
+        <ul class="list-unstyled">
+          <li><a href="index.html#downtown">King Street</a></li>
+          <li><a href="index.html#upper-king">Upper King</a></li>
+          <li><a href="index.html#west-ashley">West Ashley</a></li>
+          <li><a href="index.html#north-charleston">North Charleston</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-4">
+        <h4>Site</h4>
+        <ul class="list-unstyled">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">&copy; 2026 The Breakfast Club &middot; thebreakfastclubrestaurant.com &middot; Charleston, SC. Hours and menus change; check with each restaurant before you go.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
